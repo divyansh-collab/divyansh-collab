@@ -78,5 +78,5 @@
 ### 📫 Connect With Me
 
 - 📧 **Email:** dmishra02350@gmail.com
-- 💼 **LinkedIn:** [Add your LinkedIn URL]
-- 💻 **LeetCode:** [Add your LeetCode URL]
+- 💼 **LinkedIn:** 
+- 💻 **LeetCode:** https://leetcode.com/u/divyansh369/
