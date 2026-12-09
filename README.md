@@ -66,11 +66,15 @@
 
 ---
 
+
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyansh-collab&show_icons=true&theme=tokyonight" alt="Divyansh's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-collab&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=divyansh-collab&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyansh-collab&theme=tokyo-night" alt="GitHub Activity Graph" />
 </p>
 
 ---
