@@ -1,75 +1,121 @@
-<h1 align="center">Hi 👋, I'm Divyansh Mishra</h1>
-<h3 align="center">Full-Stack Developer | B.Tech CSE '27 | Competitive Programmer</h3>
+# 👋 Hi, I'm Divyansh Mishra
+
+<h3 align="center">🚀 Full-Stack Developer | B.Tech CSE '27 | Competitive Programmer</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+MERN+Developer;Problem+Solver+%7C+350%2B+LeetCode+Problems;Building+Scalable+Web+Applications;Always+Learning+%26+Building!" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="mailto:dmishra02350@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dmishra02350@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/divyansh-collab">
-    <img src="https://img.shields.io/badge/GitHub-divyansh--collab-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/divyansh369/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 💫 About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at **United Institute of Technology, Prayagraj** (2023–2027)
-- 💻 Building scalable **Full-Stack Web Applications** with the **MERN Stack** (MongoDB, Express.js, React.js, Node.js)
-- 🧠 Solved **350+ DSA problems** on LeetCode | **4⭐ in Java & C** on HackerRank
-- 🚀 Currently sharpening **Python 3 for DSA** and exploring **AI-assisted engineering workflows**
-- 🎯 Open to **Full-Stack Development / SDE Internships & Entry-Level Roles**
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-
-**Tools & Deployment**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at United Institute of Technology, Prayagraj (2023–2027).
+- 💻 Building full-stack web applications using the **MERN Stack**.
+- 🧠 Solved **350+ DSA problems on LeetCode**.
+- ⭐ **4-Star in Java & C** on HackerRank.
+- 🚀 Currently exploring Python for DSA and AI-assisted engineering workflows.
+- 🎯 Interested in **Software Development Engineer (SDE)** and Full-Stack Development opportunities.
+- ⚡ I enjoy solving problems, learning new technologies, and turning ideas into practical applications.
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **🌍 FairStay / Wanderlust** | Full-stack travel & smart rental marketplace with 15+ REST APIs, interactive maps, authentication, and surge-pricing intelligence. | Node.js, Express, MongoDB Atlas, Firebase, Maps API, Render |
-| **🌦️ Weather Forecast App** | Responsive weather app featuring live OpenWeatherMap API data, localStorage search caching, and dynamic weather themes. | HTML5, CSS3, JavaScript, Fetch API |
-| **🎮 Simon Game** | Interactive browser-based memory sequence game with randomized patterns across 10+ progressive levels. | HTML5, CSS3, JavaScript (DOM) |
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,cpp,c,mysql" />
+</p>
+
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
+</p>
+
+### ⚙️ Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+### 🔧 Tools & Deployment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+</p>
 
 ---
 
-### 📊 GitHub Stats
+## 🚀 Featured Projects
+
+### 🌍 FairStay / Wanderlust
+**Full-Stack Travel & Smart Rental Marketplace**
+
+- Developed a full-stack travel and rental marketplace.
+- Implemented 15+ REST APIs for application functionality.
+- Integrated authentication, interactive maps, and rental management.
+- Explored intelligent pricing and surge-pricing mechanisms.
+
+**Tech:** React, Node.js, Express.js, MongoDB Atlas, Firebase, Maps API
+
+### 🌦️ Weather Forecast Application
+**Real-Time Weather Application**
+
+- Integrated OpenWeatherMap API for live weather information.
+- Implemented search history caching using localStorage.
+- Built responsive UI with dynamic weather-based themes.
+
+**Tech:** HTML5, CSS3, JavaScript, Fetch API
+
+### 🎮 Simon Memory Game
+**Interactive Browser-Based Game**
+
+- Developed an interactive memory sequence game.
+- Implemented randomized patterns and DOM-based interactions.
+- Added progressive difficulty across 10+ levels.
+
+**Tech:** HTML5, CSS3, JavaScript
+
+---
+
+## 🧠 Competitive Programming
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=divyansh-collab&theme=tokyonight" alt="GitHub Streak" />
+  <a href="https://leetcode.com/u/divyansh369/">
+    <img src="https://img.shields.io/badge/LeetCode-350%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <img src="https://img.shields.io/badge/HackerRank-4%20Star%20Java%20%26%20C-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/divyansh369/">
+    <img src="https://leetcard.jacoblin.cool/divyansh369?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=divyansh-collab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-collab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=divyansh-collab&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -78,8 +124,28 @@
 
 ---
 
-### 📫 Connect With Me
+## 🤝 Let's Connect
 
-- 📧 **Email:** dmishra02350@gmail.com
-- 💼 **LinkedIn:** 
-- 💻 **LeetCode:** https://leetcode.com/u/divyansh369/
+<p align="center">
+  <a href="mailto:dmishra02350@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/divyansh-collab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/divyansh369/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <!-- Replace LINKEDIN_URL with your actual LinkedIn profile URL -->
+  <a href="LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  💡 <i>"Building, Learning, and Improving — One Commit at a Time."</i>
+</p>
+
+<p align="center">
+  ⭐ If you like my work, consider exploring my repositories!
+</p>
