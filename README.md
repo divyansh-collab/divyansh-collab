@@ -66,7 +66,6 @@
 
 ---
 
-
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -74,11 +73,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyansh-collab&theme=tokyo-night" alt="GitHub Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyansh-collab&theme=tokyonight" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyansh-collab&theme=tokyonight" alt="GitHub Profile Summary" />
 </p>
 
 ---
