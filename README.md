@@ -70,15 +70,15 @@ A full-stack MERN rental marketplace with transparent area pricing (**FairSafe�
 ---
 
 ### 🎥 [CONFERA — Real-Time Video Conferencing Platform](https://github.com/divyansh-collab/CONFERA)
-> [![Source](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/divyansh-collab/CONFERA)
+> [![Live Demo](https://img.shields.io/badge/Live-confera--gnpp.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=black)](https://confera-gnpp.onrender.com) [![API Health](https://img.shields.io/badge/Health-OK-2ea043?style=flat-square)](https://confera-gnpp.onrender.com/api/v1/health) [![Source](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/divyansh-collab/CONFERA)
 
-A full-stack multi-peer WebRTC video conferencing platform built for secure rooms and host controls.
+A full-stack multi-peer WebRTC video conferencing platform with host controls, on-device background blur, and a Gemini AI Copilot.
 
-- Engineered mesh audio/video conferencing using **WebRTC (`RTCPeerConnection`)**, pre-call lobby device preview, screen sharing, live chat, and persistent meeting history.
-- Implemented **JWT auth with server-side revocable session IDs (`jti`)**, `helmet`, and rate limiting so `/logout` and `/logout_all` invalidate tokens across both REST and Socket.IO.
-- Secured **Socket.IO** handshakes with room locks, passcodes, guest access policies, and host moderation actions (`Lock Room`, `Mute`, `Remove`, `End Meeting for All`).
+- Engineered mesh audio/video conferencing using **WebRTC (`RTCPeerConnection`, `replaceTrack`)**, pre-call lobby preview, screen sharing, room chat, live auto-captions, **on-device MediaPipe background blur** (WASM/Canvas), and **Web Audio speaking-while-muted detection**.
+- Implemented **JWT auth with server-revocable `jti` sessions** (MongoDB TTL collection invalidating REST and Socket.IO on `/logout` and `/logout_all`), `helmet`, rate limiting, room locks, passcodes, waiting rooms, and host controls (`Mute`, `Kick`, `End Meeting for All`).
+- Integrated **Google Gemini AI** (`gemini-3.5-flash-lite`) meeting briefs and transcript-grounded Q&A Copilot with room-scoped authorization; deployed live on **Render** and verified with **13 automated tests** (`10` `node:test` integration + `3` RTL).
 
-**Tech:** `React` · `Material UI` · `Node.js` · `Express` · `MongoDB` · `WebRTC` · `Socket.IO` · `JWT`
+**Tech:** `React 18` · `Material UI` · `Node.js` · `Express` · `MongoDB Atlas` · `WebRTC` · `Socket.IO` · `JWT` · `Google Gemini AI` · `MediaPipe` · `Render`
 
 ---
 
@@ -161,8 +161,8 @@ A structured repository documenting weekly hands-on builds toward production AI 
 | Qualification | Institution | Year | Result |
 | --- | --- | --- | --- |
 | **B.Tech CSE** | United Institute of Technology, Prayagraj | 2023–2027 | **8.2 CGPA** |
-| **Senior Secondary (XII)** | — | 2021 | 80% |
-| **Secondary (X)** | — | 2019 | 80% |
+| **Senior Secondary (XII)** | — | 2022 | 80% |
+| **Secondary (X)** | — | 2020 | 80% |
 
 **Core Coursework:** Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks
 
