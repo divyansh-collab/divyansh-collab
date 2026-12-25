@@ -161,8 +161,8 @@ A structured repository documenting weekly hands-on builds toward production AI 
 | Qualification | Institution | Year | Result |
 | --- | --- | --- | --- |
 | **B.Tech CSE** | United Institute of Technology, Prayagraj | 2023–2027 | **8.2 CGPA** |
-| **Senior Secondary (XII)** | — | 2022 | 80% |
-| **Secondary (X)** | — | 2020 | 80% |
+| **Senior Secondary (XII, PCM)** | Dwarika Prasad Public School (CBSE) | 2022 | 80% |
+| **Secondary (X)** | Bishop George School, Prayagraj (CISCE) | 2020 | 80% |
 
 **Core Coursework:** Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks
 
