@@ -149,9 +149,9 @@ A structured repository documenting weekly hands-on builds toward production AI 
 
 ## 💼 Internships
 
-- **IBM Generative AI Virtual Internship** — *IBM SkillsBuild (May 2024 – June 2024)*
+- **IBM Generative AI Virtual Internship** — *IBM SkillsBuild (June 2025 – August 2025)*
   - 45-day internship focused on Generative AI, LLMs, prompt engineering, and AI-assisted debugging/documentation workflows.
-- **Core Java Offline Campus Internship** — *United Institute of Technology, Prayagraj (June 2025 – August 2025)*
+- **Core Java Offline Campus Internship** — *United Institute of Technology, Prayagraj (May 2024 – June 2024)*
   - 45-day hands-on training covering OOP, exception handling, Collections, data structures, and file I/O in Java.
 
 ---
