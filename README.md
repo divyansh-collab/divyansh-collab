@@ -1,201 +1,177 @@
-<!-- ===================================================== -->
-<!--                 DIVYANSH MISHRA                        -->
-<!-- ===================================================== -->
-
-<h1 align="center">Hi 👋, I'm Divyansh Mishra</h1>
-
-<h3 align="center">Full-Stack Developer | MERN Stack | AI Engineering Learner</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Full-Stack+MERN+Developer;Building+Production-Ready+Web+Apps;Real-Time+WebRTC+%26+Socket.IO+Engineer;Exploring+RAG+%26+AI+Engineering;350%2B+DSA+Problems+Solved" alt="Typing SVG" />
+  <img src="banner.png" alt="Divyansh Mishra — purple pixel-art developer banner" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:dmishra02350@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/divyansh-mishra-536aa3367">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/divyansh369/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://github.com/divyansh-collab">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <img src="https://img.shields.io/badge/B.Tech%20CSE%20'27-UIT%20Prayagraj-8F63AA?style=flat-square&labelColor=241B2D" alt="B.Tech CSE '27 at UIT Prayagraj" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20SDE-BB8BDC?style=flat-square&labelColor=241B2D" alt="Focus: Full-Stack and SDE" />
+  <img src="https://img.shields.io/badge/DSA-350%2B%20LeetCode-8F63AA?style=flat-square&labelColor=241B2D" alt="350+ LeetCode problems solved" />
+  <img src="https://img.shields.io/badge/Mindset-Code%20%E2%80%A2%20Build%20%E2%80%A2%20Ship-BB8BDC?style=flat-square&labelColor=241B2D" alt="Mindset: Code, Build, Ship" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/divyansh-mishra-536aa3367"><img src="https://img.shields.io/badge/LinkedIn-Connect-8760A6?style=flat-square&logo=linkedin&logoColor=white&labelColor=241B2D" alt="LinkedIn" /></a>
+  <a href="https://github.com/divyansh-collab?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-8760A6?style=flat-square&logo=github&logoColor=white&labelColor=241B2D" alt="GitHub Repositories" /></a>
+  <a href="https://leetcode.com/u/divyansh369/"><img src="https://img.shields.io/badge/LeetCode-Profile-8760A6?style=flat-square&logo=leetcode&logoColor=white&labelColor=241B2D" alt="LeetCode" /></a>
+  <a href="mailto:dmishra02350@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8760A6?style=flat-square&logo=gmail&logoColor=white&labelColor=241B2D" alt="Email" /></a>
 </p>
 
 ---
 
-## 🚀 About Me
+## ✦ About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at **United Institute of Technology, Prayagraj** (2023–2027 · **8.2 CGPA**).
-- 💻 Full-Stack Developer shipping deployed applications with **React, Node.js, Express, MongoDB**, and modern cloud hosting (**Vercel, Railway, Render, AWS S3**).
-- ⚡ Experienced in **JWT auth/authorization, WebRTC, Socket.IO, REST APIs, automated testing**, and **GitHub Actions CI**.
-- 🤖 Actively documenting my progression in **Python, LLMs, and RAG pipelines** in [`AI-Engineer-Journey`](https://github.com/divyansh-collab/AI-Engineer-Journey).
-- 🧠 Solved **350+ DSA problems on LeetCode** & earned **4-Star ratings in Java and C on HackerRank**.
-- 🏆 Presented a working team prototype at **Smart India Hackathon (SIH)**.
-- 🎯 Open to **SDE / Software Developer / Full-Stack** roles & internships.
+I'm **Divyansh Mishra**, a **Computer Science & Engineering undergraduate at United Institute of Technology, Prayagraj** (2023–2027 · **8.2 CGPA**).
 
----
+I enjoy turning ideas into reliable, deployed full-stack software using **React, Node.js, Express, and MongoDB**, with hands-on experience in **real-time systems (WebRTC, Socket.IO)**, secure authentication, automated testing, and **GitHub Actions CI**.
 
-## 🚀 Featured Projects
+Outside full-stack projects, I've solved **350+ DSA problems on LeetCode**, earned **4-star ratings in Java and C on HackerRank**, presented a team prototype at **Smart India Hackathon (SIH)**, and actively document my **Python, LLM, and RAG** builds in [`AI-Engineer-Journey`](https://github.com/divyansh-collab/AI-Engineer-Journey). I'm currently open to **SDE & Full-Stack roles and internships**.
 
-### 🌳 [GitForge — Code Hosting & Issue Tracking Platform](https://github.com/divyansh-collab/GITHUB)
-> [![Live Demo](https://img.shields.io/badge/Live-gitforge--chi.vercel.app-2ea043?style=flat-square&logo=vercel&logoColor=white)](https://gitforge-chi.vercel.app) [![API Health](https://img.shields.io/badge/API-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)](https://gitforge-api-production-4bbab30d.up.railway.app/health) [![CI](https://img.shields.io/github/actions/workflow/status/divyansh-collab/GITHUB/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/divyansh-collab/GITHUB/actions)
+## 🛠 Tech Stack
 
-A full-stack GitHub-inspired repository platform paired with a custom Git-like CLI tool.
+### Languages & Markup
 
-- Built and deployed across **Vercel** (frontend) and **Railway** (backend API) backed by **MongoDB Atlas**.
-- Implemented JWT authentication, ownership authorization, safe field projections, strict CORS, security headers, public/private repos, atomic starring, follow/unfollow, and full **Issue CRUD** with status filtering.
-- Built a real **365-day contribution heatmap** driven by MongoDB activity records with private-repo visibility protection.
-- Engineered a custom CLI (`init`, `add`, `commit`, `revert`, `push`, `pull`) using `yargs` with nested snapshots, parent commit links, staging reset, path-traversal guards, and optional incremental **AWS S3 v3** sync.
-- Verified with `node:test`, **Vitest + React Testing Library**, ESLint, and **GitHub Actions CI**.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,py,cpp,c,mysql,html,css&theme=dark" alt="Java, JavaScript, Python, C++, C, MySQL, HTML, CSS" />
+</p>
+
+**Programming:** `Java` · `JavaScript (ES6+)` · `Python` · `C++` · `C` · `SQL`  
+**Markup & Styling:** `HTML5` · `CSS3`
+
+### Frameworks, Databases & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,mui,nodejs,express,mongodb,aws,docker,vercel&theme=dark" alt="React, Vite, Material UI, Node.js, Express, MongoDB, AWS, Docker, Vercel" />
+</p>
+
+**Frontend:** `React.js` · `Vite` · `React Router` · `Material UI`  
+**Backend & Real-Time:** `Node.js` · `Express.js` · `RESTful APIs` · `Socket.IO` · `WebRTC` · `JWT` · `Passport.js`  
+**Databases & Cloud:** `MongoDB Atlas` · `Mongoose` · `MySQL` · `AWS S3` · `Docker` · `Vercel` · `Railway` · `Render`
+
+### IDEs, Testing & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,postman,vitest&theme=dark" alt="Visual Studio Code, Git, GitHub, GitHub Actions, Postman, Vitest" />
+</p>
+
+`Visual Studio Code` · `Git` · `GitHub` · `GitHub Actions CI` · `Postman` · `Vitest` · `Testing Library` · `node:test` · `ESLint`
+
+### Technical Foundations & AI
+
+`Data Structures` · `Algorithms` · `Complexity Analysis` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks` · `Google Gemini API` · `Prompt Engineering` · `RAG`
+
+## 📂 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/divyansh-collab/GITHUB">
+    <img src="gitforge-card.png" alt="GitForge — Code Hosting, Issue Tracking and CLI" width="48%" />
+  </a>
+  <a href="https://github.com/divyansh-collab/CONFERA">
+    <img src="confera-card.png" alt="Confera — Real-Time Video Conferencing with AI Copilot" width="48%" />
+  </a>
+</p>
+
+<details>
+<summary><strong>✦ GitForge — Features & technical highlights</strong></summary>
+
+A full-stack GitHub-inspired code hosting and issue tracking platform paired with a custom version-control CLI.
+
+- Custom CLI (`init`, `add`, `commit`, `revert`, `push`, `pull`) with parent-linked commits, staging reset, path-traversal protection, and optional incremental **AWS S3 v3** sync
+- REST APIs and Mongoose models for repositories, issues, stars, follows, and a real **365-day MongoDB activity heatmap** with private-repo visibility isolation
+- Cut the production JavaScript bundle by **54%** (`646.7 kB` → `297.6 kB`); verified with **21 automated tests** (`node:test`, Vitest + RTL) and **GitHub Actions CI**
 
 **Tech:** `React 18` · `Vite 6` · `Node.js` · `Express` · `MongoDB` · `Mongoose` · `AWS S3 v3` · `Socket.IO` · `Yargs` · `Vercel` · `Railway`
 
----
+[View repository](https://github.com/divyansh-collab/GITHUB) · [Live demo](https://gitforge-chi.vercel.app) · [API health](https://gitforge-api-production-4bbab30d.up.railway.app/health)
 
-### 🏡 [FairStay — Universal Vacation Rentals & Stays](https://github.com/divyansh-collab/Fair-Stay-)
-> [![Live Demo](https://img.shields.io/badge/Live-fair--stay.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=black)](https://fair-stay.onrender.com) [![Tests](https://img.shields.io/badge/Tests-126%2F126%20passed-2ea043?style=flat-square)](https://github.com/divyansh-collab/Fair-Stay-)
+</details>
 
-A full-stack MERN rental marketplace with transparent area pricing (**FairSafe™**) and an AI Trip Assistant.
+<details>
+<summary><strong>✦ Confera — Features & technical highlights</strong></summary>
 
-- Built a searchable marketplace featuring **166 verified stays** across Indian vacation and spiritual corridors with multi-word instant search and category/price filtering.
-- Integrated **Google Gemini 1.5 Flash** as an AI travel concierge alongside **Google Places** imagery.
-- Added automated test coverage (**126/126 tests passing**) and deployed live on **Render**.
+A multi-peer WebRTC video conferencing platform with host moderation, on-device background blur, and a Gemini AI Copilot.
 
-**Tech:** `React 19` · `Vite 6` · `Node.js` · `Express` · `MongoDB Atlas` · `Google Gemini AI` · `Render`
-
----
-
-### 🎥 [CONFERA — Real-Time Video Conferencing Platform](https://github.com/divyansh-collab/CONFERA)
-> [![Live Demo](https://img.shields.io/badge/Live-confera--gnpp.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=black)](https://confera-gnpp.onrender.com) [![API Health](https://img.shields.io/badge/Health-OK-2ea043?style=flat-square)](https://confera-gnpp.onrender.com/api/v1/health) [![Source](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/divyansh-collab/CONFERA)
-
-A full-stack multi-peer WebRTC video conferencing platform with host controls, on-device background blur, and a Gemini AI Copilot.
-
-- Engineered mesh audio/video conferencing using **WebRTC (`RTCPeerConnection`, `replaceTrack`)**, pre-call lobby preview, screen sharing, room chat, live auto-captions, **on-device MediaPipe background blur** (WASM/Canvas), and **Web Audio speaking-while-muted detection**.
-- Implemented **JWT auth with server-revocable `jti` sessions** (MongoDB TTL collection invalidating REST and Socket.IO on `/logout` and `/logout_all`), `helmet`, rate limiting, room locks, passcodes, waiting rooms, and host controls (`Mute`, `Kick`, `End Meeting for All`).
-- Integrated **Google Gemini AI** (`gemini-3.5-flash-lite`) meeting briefs and transcript-grounded Q&A Copilot with room-scoped authorization; deployed live on **Render** and verified with **13 automated tests** (`10` `node:test` integration + `3` RTL).
+- Mesh audio/video, screen sharing, room chat, live auto-captions, **on-device MediaPipe background blur** (WASM/Canvas), and Web Audio speaking-while-muted detection
+- Host controls (waiting room, passcodes, room lock, mute, remove, end for all) backed by **revocable JWT `jti` sessions** and rate limiting
+- **Google Gemini** meeting briefs and transcript-grounded Q&A Copilot with room-scoped authorization; verified with **13 automated tests** (`10` `node:test` + `3` RTL)
 
 **Tech:** `React 18` · `Material UI` · `Node.js` · `Express` · `MongoDB Atlas` · `WebRTC` · `Socket.IO` · `JWT` · `Google Gemini AI` · `MediaPipe` · `Render`
 
----
+[View repository](https://github.com/divyansh-collab/CONFERA) · [Live demo](https://confera-gnpp.onrender.com) · [API health](https://confera-gnpp.onrender.com/api/v1/health)
 
-### 🤖 [AI Engineer Journey — Weekly Roadmap & RAG Labs](https://github.com/divyansh-collab/AI-Engineer-Journey)
-> [![Status](https://img.shields.io/badge/Status-In%20Progress-2ea44f?style=flat-square)](https://github.com/divyansh-collab/AI-Engineer-Journey) [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/divyansh-collab/AI-Engineer-Journey)
+</details>
 
-A structured repository documenting weekly hands-on builds toward production AI engineering.
-
-- Includes AI engineering foundations, applied mini-projects, and a **YouTube Scraper & RAG Pipeline (`ytscraper/ytrag`)** in Week 3.
-- Continuously updated with upcoming modules on advanced AI workflows, agents, evaluation, and deployment.
-
-**Tech:** `Python` · `RAG` · `LLMs` · `HTML`
-
----
-
-## 🛠️ Technical Skills
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,python,c,mysql" alt="Languages"/>
-</p>
-
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,mui" alt="Frontend"/>
-</p>
-
-**Backend, Real-Time & Auth**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase" alt="Backend"/>
-  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC"/>
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-</p>
-
-**Databases, Cloud & AI**
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,aws" alt="Databases and Cloud"/>
-  <img src="https://img.shields.io/badge/AWS_S3_v3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-</p>
-
-**DevOps, Testing & Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,postman,vercel" alt="Tools"/>
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
-</p>
-
----
-
-## 🧠 Competitive Programming & Achievements
-
-<p align="left">
-  <a href="https://leetcode.com/u/divyansh369/">
-    <img src="https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <img src="https://img.shields.io/badge/HackerRank-4%E2%98%85%20Java%20%26%20C-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-  <img src="https://img.shields.io/badge/SIH-Team%20Prototype-0A66C2?style=for-the-badge" alt="Smart India Hackathon"/>
-</p>
-
-- Solved **350+ DSA problems** across arrays, strings, hash maps, trees, graphs, and dynamic programming.
-- **4-Star** ratings in **Java** and **C** on HackerRank.
-- Built and presented a working team prototype at **Smart India Hackathon (SIH)**.
-
----
-
-## 💼 Internships
-
-- **IBM Generative AI Virtual Internship** — *IBM SkillsBuild (June 2025 – August 2025)*
-  - 45-day internship focused on Generative AI, LLMs, prompt engineering, and AI-assisted debugging/documentation workflows.
-- **Core Java Offline Campus Internship** — *United Institute of Technology, Prayagraj (May 2024 – June 2024)*
-  - 45-day hands-on training covering OOP, exception handling, Collections, data structures, and file I/O in Java.
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Year | Result |
-| --- | --- | --- | --- |
-| **B.Tech CSE** | United Institute of Technology, Prayagraj | 2023–2027 | **8.2 CGPA** |
-| **Senior Secondary (XII, PCM)** | Dwarika Prasad Public School (CBSE) | 2022 | 80% |
-| **Secondary (X)** | Bishop George School, Prayagraj (CISCE) | 2020 | 80% |
-
-**Core Coursework:** Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks
-
----
-
-## 📊 GitHub Statistics
+<br />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=divyansh-collab&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-collab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <a href="https://github.com/divyansh-collab/Fair-Stay-">
+    <img src="fairstay-card.png" alt="FairStay — AI-Assisted Vacation Rental Platform" width="48%" />
+  </a>
+  <a href="https://github.com/divyansh-collab/AI-Engineer-Journey">
+    <img src="aijourney-card.png" alt="AI Engineer Journey — Weekly Roadmap and RAG Labs" width="48%" />
+  </a>
+</p>
+
+<details>
+<summary><strong>✦ FairStay — Features & technical highlights</strong></summary>
+
+A full-stack MERN vacation rental marketplace with transparent area pricing (**FairSafe™**) and an AI travel concierge.
+
+- **166 verified stays** across Indian vacation and spiritual corridors with multi-word search, category/price filters, and Google Places imagery
+- **Google Gemini** travel concierge for natural-language search, itinerary recommendations, and festival price predictions
+- Dual-identifier login with **OTP email verification** (Resend / Nodemailer), **Stripe checkout**, and **126/126 automated tests passing**
+
+**Tech:** `React 19` · `Vite 6` · `Node.js` · `Express` · `MongoDB Atlas` · `Google Gemini AI` · `Stripe` · `Render`
+
+[View repository](https://github.com/divyansh-collab/Fair-Stay-) · [Live demo](https://fair-stay.onrender.com)
+
+</details>
+
+<details>
+<summary><strong>✦ AI Engineer Journey — Features & technical highlights</strong></summary>
+
+A structured weekly repository documenting my progression from AI engineering foundations to RAG pipelines and LLM applications.
+
+- Modular **YouTube Scraper & RAG Pipeline** (`week3/ytscraper/ytrag/`) covering playlist ingestion, transcription, embeddings, vector indexing, and retrieval evaluation
+- Ongoing weekly builds moving into advanced AI workflows, agents, evaluation, and deployment
+
+**Tech:** `Python` · `Embeddings` · `Vector Indexing` · `RAG` · `LLMs`
+
+[View repository](https://github.com/divyansh-collab/AI-Engineer-Journey)
+
+</details>
+
+<sub>Live demos are hosted on Vercel, Railway, and Render; free-tier Render services may take 30–50 seconds to wake up on the first request.</sub>
+
+## ☾ Currently Exploring
+
+- Building modular **RAG pipelines**, embeddings workflows, and evaluation tooling in Python
+- Strengthening **data structures, algorithms, and system design** beyond 350+ LeetCode problems
+- Shipping cleaner, thoroughly tested full-stack applications with **CI/CD** automation
+- Exploring scalable backend patterns, cloud deployment, and **AI-assisted developer tools**
+
+## ❖ Internships & Highlights
+
+- **Generative AI Virtual Internship** — *IBM SkillsBuild (Jun 2025 – Aug 2025)* · Applied prompt engineering to AI-assisted workflows and evaluated outputs across test cases.
+- **Core Java Campus Internship** — *United Institute of Technology, Prayagraj (May 2024 – Jun 2024)* · Built and debugged modular Java programs using OOP, Collections, exception handling, and file I/O.
+- **Achievements** — `350+ LeetCode` · `4★ Java & C (HackerRank)` · Presented a team prototype at **Smart India Hackathon (SIH)**.
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=divyansh-collab&show_icons=true&hide_rank=true&hide_border=true&bg_color=201725&title_color=C596E6&text_color=E8DFF0&icon_color=B986D9" alt="GitHub statistics" width="440" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=divyansh-collab&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=divyansh-collab&layout=compact&hide_border=true&bg_color=201725&title_color=C596E6&text_color=E8DFF0" alt="Languages used in public repositories" width="350" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com?user=divyansh-collab&hide_border=true&background=201725&ring=C596E6&fire=BB8BDC&currStreakLabel=C596E6&sideLabels=E8DFF0&currStreakNum=F3ECFA&sideNums=F3ECFA&dates=B8A8C9&stroke=3D2854" alt="GitHub contribution streak" width="420" />
 </p>
+
+<sub>Activity cards are provided by external services and may occasionally be unavailable. Language statistics reflect public repository code, not every language I know.</sub>
 
 ---
 
-## 🤝 Connect With Me
-
 <p align="center">
-  <a href="mailto:dmishra02350@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://linkedin.com/in/divyansh-mishra-536aa3367">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/divyansh-collab">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://leetcode.com/u/divyansh369/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
+  <strong>✦ Code · Build · Ship ✦</strong><br />
+  <sub>Thanks for visiting my corner of GitHub.</sub>
 </p>
-
-<h3 align="center">💡 Code. Build. Solve. Repeat.</h3>
